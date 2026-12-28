@@ -1,6 +1,6 @@
 # Soda Kachi
 
-Sitio estático en HTML y CSS para Soda Kachi, Cachí, Cartago. No requiere instalación, compilación ni JavaScript. Montserrat está alojada localmente en `public/fonts/` bajo SIL Open Font License; el respaldo usa fuentes del sistema.
+Sitio estático para Soda Kachi, Cachí, Cartago. Montserrat está alojada localmente en `public/fonts/` bajo SIL Open Font License; el respaldo usa fuentes del sistema. El mapa es un embed de Google Maps y requiere conexión a internet.
 
 ## Estructura
 
@@ -42,7 +42,7 @@ README.md
 - En herramientas de desarrollo del navegador, pestaña **Network**, selecciona una respuesta y confirma `Content-Security-Policy`, `Strict-Transport-Security`, `X-Content-Type-Options`, `X-Frame-Options`, `Referrer-Policy` y `Permissions-Policy`.
 - Revisa también `public/_headers` con `curl -I https://TU-DOMINIO/` y `curl -I https://TU-DOMINIO/no-existe`.
 - En las herramientas de desarrollo, activa la vista de dispositivo móvil y prueba anchos de 320 px, 375 px y 430 px. Confirma que los botones se apilen y no haya desplazamiento horizontal.
-- Prueba el foco con Tab y el enlace de eventos. El enlace abre WhatsApp con el mensaje solicitado.
+- Prueba el foco con Tab, los enlaces de llamada, correo y Google Maps, y el enlace de eventos. El enlace abre WhatsApp con el mensaje solicitado.
 
 ## Activar manualmente
 
