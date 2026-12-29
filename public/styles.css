@@ -166,3 +166,40 @@ h1, h2, p { margin-top: 0; }
   .hours-list dd { text-align: left; }
   .map-heading { align-items: flex-start; flex-direction: column; gap: 8px; }
 }
+
+/* Superficie cálida y tarjetas para Visítanos. */
+:root { color-scheme: light; --ink: #282720; --cream: #f5f1e8; --gold: #a85a2a; --red: #8b3524; --muted-gold: #b88654; background: #f5f1e8; color: #282720; }
+body { background: #f5f1e8; color: #282720; }
+.site-header { background: #eee8dc; border-color: #a85a2a; }
+.brand, .location { color: #282720; }
+.action-events { background: #c89750; color: #211f1a; }
+.menu-section, .detail-card, .map-card { background: #fbf9f4; border: 1px solid #d8cbb8; }
+.menu-section li { border-color: #e7dfd2; }
+.price, .hours-list dd { color: #282720; }
+.hours-list dt, .call-card p, .comments-card p:not(.eyebrow) { color: #4a473f; }
+.comments-card { background: #eee8dc; border: 1px solid #d8cbb8; }
+.comments-card h2, .menu-heading h1 { color: #282720; }
+.map-heading a, .comment-link, .back-link, .visit-footer a, .eyebrow { color: #87431f; }
+.map-frame { min-height: 300px; display: flex; flex-direction: column; background: #eee8dc; }
+.map-frame iframe { flex: 1; min-height: 260px; }
+.map-fallback { margin: 0; padding: 9px 12px; color: #282720; font-size: .85rem; }
+.map-fallback a { color: #713718; text-underline-offset: 3px; }
+.reviews { margin-top: 24px; padding: 22px 0; }
+.reviews-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 14px; }
+.reviews-heading h2 { margin: 0; font-size: 1.25rem; }
+.reviews-heading a { color: #713718; text-underline-offset: 3px; }
+.review-track { overflow: hidden; mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent); }
+.review-marquee { display: flex; width: max-content; will-change: transform; animation: review-scroll 55s linear infinite; }
+.review-track:hover .review-marquee, .review-track:focus-within .review-marquee { animation-play-state: paused; }
+.review-group { display: flex; gap: 14px; padding-right: 14px; }
+.review-card { width: 270px; min-height: 205px; padding: 16px; border: 1px solid #d8cbb8; border-radius: 12px; background: #fbf9f4; display: grid; grid-template-columns: 38px 1fr; grid-template-rows: auto auto 1fr auto auto; gap: 5px 10px; }
+.review-avatar { width: 38px; height: 38px; border-radius: 50%; display: grid; place-items: center; background: #ead9c5; color: #542e1d; font-weight: 700; grid-row: span 2; }
+.review-card h3 { margin: 0; align-self: end; font-size: .94rem; }
+.review-stars { margin: 0; color: #875015; letter-spacing: .08em; }
+.review-text { grid-column: 1 / -1; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; line-height: 1.45; }
+.review-card time, .review-card a { grid-column: 1 / -1; color: #5f3d28; font-size: .8rem; }
+.review-empty { margin: 0; padding: 18px; border: 1px solid #d8cbb8; border-radius: 10px; background: #fbf9f4; }
+.review-empty a { color: #713718; }
+@keyframes review-scroll { to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .review-marquee { animation: none; transform: none; } }
+@media (max-width: 720px) { .reviews-heading { align-items: flex-start; flex-direction: column; } }
